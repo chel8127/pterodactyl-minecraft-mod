@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "pterodactyl",
+  "version": "${version}",
+  "name": "Pterodactyl Panel Integration",
+  "description": "Integrate Pterodactyl panel management directly into Minecraft",
+  "authors": ["chel8127"],
+  "contact": {
+    "homepage": "https://github.com/chel8127/pterodactyl-minecraft-mod",
+    "sources": "https://github.com/chel8127/pterodactyl-minecraft-mod"
+  },
+  "license": "MIT",
+  "icon": "assets/pterodactyl/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.pterodactyl.minecraft.PterodactylMod"],
+    "client": ["com.pterodactyl.minecraft.client.PterodactylClientMod"],
+    "modmenu": ["com.pterodactyl.minecraft.config.ModMenuIntegration"]
+  },
+  "mixins": ["pterodactyl.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "minecraft": "${minecraft_version}",
+    "modmenu": "*"
+  }
+}
