@@ -72,8 +72,9 @@ public class PterodactylMainScreen extends Screen {
             for (ServerList.Server server : serverList.servers) {
                 context.drawTextWithShadow(this.textRenderer, Text.literal("§6" + server.name), 20, y, 0xFFFFFF);
                 context.drawTextWithShadow(this.textRenderer, Text.literal("ID: " + server.id), 30, y + 12, 0xAAAAAA);
-                context.drawTextWithShadow(this.textRenderer, Text.literal("Node: " + server.node), 30, y + 22, 0xAAAAAA);
-                y += 40;
+                context.drawTextWithShadow(this.textRenderer, Text.literal("IP: " + server.ip), 30, y + 22, 0xAAAAAA);
+                context.drawTextWithShadow(this.textRenderer, Text.literal("Node: " + server.node), 30, y + 32, 0xAAAAAA);
+                y += 50;
             }
         } else {
             context.drawCenteredTextWithShadow(this.textRenderer, Text.literal("No servers found"), this.width / 2, this.height / 2, 0xAAAAAA);
